@@ -1,0 +1,84 @@
+/* =============================================
+   GOOGLE FONTS
+   Cormorant Garamond — high fashion editorial
+   DM Sans — clean modern body
+   ============================================= */
+   @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap');
+
+   /* =============================================
+      COLOUR VARIABLES — light, warm, editorial
+      ============================================= */
+   :root {
+     --cream:   #FAF7F2;
+     --warm:    #F2EBE0;
+     --paper:   #EDE4D8;
+     --rose:    #C4716A;
+     --blush:   #E8B4B0;
+     --ink:     #1A1210;
+     --brown:   #6B4C3B;
+     --muted:   #9C8878;
+     --border:  #DDD0C4;
+     --white:   #FFFFFF;
+   }
+   
+   /* =============================================
+      RESET
+      ============================================= */
+   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+   html { scroll-behavior: smooth; }
+   body { background-color: var(--cream); color: var(--ink); font-family: 'DM Sans', sans-serif; font-weight: 300; }
+   a    { text-decoration: none; color: inherit; }
+   ul   { list-style: none; }
+   img  { max-width: 100%; display: block; }
+   
+   /* =============================================
+      SHARED UTILITIES
+      ============================================= */
+   .page-wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+   
+   .eyebrow {
+     display: inline-block;
+     font-size: 10px;
+     font-weight: 500;
+     letter-spacing: 5px;
+     text-transform: uppercase;
+     color: var(--rose);
+     margin-bottom: 16px;
+   }
+   
+   .display-heading {
+     font-family: 'Cormorant Garamond', serif;
+     font-size: clamp(40px, 6vw, 72px);
+     font-weight: 300;
+     line-height: 1.1;
+     margin-bottom: 48px;
+     color: var(--ink);
+   }
+   
+   .display-heading em { font-style: italic; color: var(--rose); }
+   
+   @media (max-width: 768px) {
+    .top-bar__nav    { display: none; }
+    .top-bar__toggle { display: flex; }
+  
+    .ts-banner { flex-direction: column; text-align: center; }
+    .ts-banner__issue { justify-content: center; }
+    .ts-banner__btns  { justify-content: center; }
+  
+    .ts-story__layout { flex-direction: column-reverse; }
+  
+    .album-row  { flex-direction: column; gap: 12px; }
+    .honour-row { flex-direction: column; gap: 8px; }
+  
+    .ts-link-row { flex-direction: column; align-items: flex-start; gap: 6px; }
+  
+    .page-footer__inner { flex-direction: column; align-items: flex-start; }
+  }
+  
+  @media (max-width: 480px) {
+    .display-heading { font-size: 32px; }
+    .ts-banner__title        { font-size: 64px; }
+    .ts-banner__title-italic { font-size: 64px; }
+    .ts-connect__fan-box { padding: 32px 20px; }
+  }
+  

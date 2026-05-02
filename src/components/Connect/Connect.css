@@ -1,0 +1,64 @@
+.ts-connect { padding: 100px 0; background-color: var(--paper); }
+
+.ts-connect__quote {
+  margin-bottom: 72px; padding: 48px 0;
+  border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+
+.ts-connect__quote-text {
+  font-family: 'Cormorant Garamond', serif; font-style: italic;
+  font-size: clamp(22px, 3.5vw, 36px); font-weight: 300; color: var(--ink);
+  line-height: 1.5; margin-bottom: 16px;
+  max-width: 700px; margin-left: auto; margin-right: auto;
+}
+
+.ts-connect__quote-by {
+  font-size: 10px; letter-spacing: 4px;
+  text-transform: uppercase; color: var(--rose);
+}
+
+.ts-connect__grid { display: flex; flex-direction: column; gap: 0; }
+
+.ts-link-row {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 22px 0; border-bottom: 1px solid var(--border);
+  transition: padding-left 0.2s;
+}
+.ts-link-row:hover { padding-left: 8px; }
+
+.ts-link-row__left { display: flex; align-items: center; gap: 20px; }
+
+.ts-link-row__icon { font-size: 22px; min-width: 32px; }
+
+.ts-link-row__platform {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px; font-weight: 400; color: var(--ink);
+}
+
+.ts-link-row__handle { font-size: 12px; color: var(--muted); margin-left: 4px; }
+
+.ts-link-row__right { display: flex; align-items: center; gap: 16px; }
+
+.ts-link-row__count {
+  font-size: 11px; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--rose);
+}
+
+.ts-connect__arrow { font-size: 18px; color: var(--rose); transition: transform 0.2s; }
+.ts-link-row:hover .ts-connect__arrow { transform: translateX(6px); }
+
+.ts-connect__fan-box {
+  margin-top: 64px; padding: 48px;
+  background-color: var(--rose); text-align: center;
+}
+
+.ts-connect__fan-title {
+  font-family: 'Cormorant Garamond', serif; font-style: italic;
+  font-size: 32px; font-weight: 300; color: var(--white); margin-bottom: 12px;
+}
+
+.ts-connect__fan-text {
+  font-size: 14px; font-weight: 300; color: rgba(255,255,255,0.85);
+  max-width: 460px; margin: 0 auto; line-height: 1.8;
+}

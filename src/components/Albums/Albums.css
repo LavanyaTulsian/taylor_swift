@@ -1,0 +1,44 @@
+.ts-albums { padding: 100px 0; background-color: var(--cream); }
+
+.ts-albums__tabs {
+  display: flex; gap: 0; margin-bottom: 48px;
+  border-bottom: 1px solid var(--border); flex-wrap: wrap;
+}
+
+.tab-btn {
+  font-size: 11px; font-weight: 500; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--muted);
+  background-color: transparent; border: none;
+  border-bottom: 2px solid transparent;
+  padding: 14px 24px; cursor: pointer; margin-bottom: -1px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.tab-btn:hover { color: var(--rose); }
+.tab-btn.active { color: var(--rose); border-bottom-color: var(--rose); }
+
+.ts-albums__list { display: flex; flex-direction: column; gap: 0; }
+
+.album-row {
+  display: flex; align-items: flex-start;
+  padding: 28px 0; border-bottom: 1px solid var(--border);
+}
+
+.album-row__year {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14px; font-weight: 300; color: var(--muted);
+  min-width: 48px; padding-top: 4px;
+}
+
+.album-row__title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px; font-weight: 400; font-style: italic;
+  color: var(--ink); min-width: 200px; flex: 1; line-height: 1.1;
+}
+
+.album-row__meta { display: flex; flex-direction: column; gap: 6px; min-width: 100px; }
+
+.album-row__tracks { font-size: 11px; color: var(--muted); }
+
+.album-row__desc {
+  font-size: 13px; color: var(--muted); line-height: 1.7; flex: 2;
+}

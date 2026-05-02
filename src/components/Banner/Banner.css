@@ -1,0 +1,52 @@
+.ts-banner {
+  min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 100px 28px 60px; background-color: var(--cream);
+  position: relative; overflow: hidden;
+}
+
+.ts-banner__bg-number {
+  position: absolute; right: -2rem; bottom: -4rem;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(200px, 40vw, 420px); font-weight: 300;
+  color: transparent; -webkit-text-stroke: 1px rgba(196,113,106,0.25);
+  line-height: 1; user-select: none; pointer-events: none;
+}
+
+.ts-banner__content { max-width: 600px; position: relative; z-index: 1; text-align: center; }
+
+.ts-banner__issue {
+  font-size: 10px; font-weight: 500; letter-spacing: 5px;
+  text-transform: uppercase; color: var(--muted);
+  margin-bottom: 24px; display: flex; align-items: center; gap: 12px; justify-content: center;
+}
+
+.ts-banner__title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(72px, 16vw, 160px); font-weight: 300; line-height: 0.9; color: var(--ink);
+}
+
+.ts-banner__title-italic {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(72px, 16vw, 160px); font-weight: 300;
+  font-style: italic; line-height: 0.9; color: var(--rose); margin-bottom: 32px;
+}
+
+.ts-banner__btns { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+
+.btn-rose {
+  background-color: var(--rose); color: var(--white);
+  padding: 14px 36px; font-size: 11px; font-weight: 500;
+  letter-spacing: 3px; text-transform: uppercase;
+  border: 1px solid var(--rose); cursor: pointer; display: inline-block;
+  transition: background-color 0.2s;
+}
+.btn-rose:hover { background-color: #b5625b; }
+
+.btn-outline-ink {
+  background-color: transparent; color: var(--ink);
+  padding: 14px 36px; font-size: 11px; font-weight: 500;
+  letter-spacing: 3px; text-transform: uppercase;
+  border: 1px solid var(--border); cursor: pointer; display: inline-block;
+  transition: border-color 0.2s, color 0.2s;
+}
+.btn-outline-ink:hover { border-color: var(--rose); color: var(--rose); }

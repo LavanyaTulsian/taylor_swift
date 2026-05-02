@@ -1,0 +1,79 @@
+.top-bar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background-color: rgba(250, 247, 242, 0.97);
+  border-bottom: 1px solid var(--border);
+}
+
+.top-bar__row {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 28px; max-width: 1080px; margin: 0 auto;
+}
+
+.top-bar__brand {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px; font-style: italic; font-weight: 400;
+  color: var(--ink); letter-spacing: 1px;
+}
+.top-bar__brand span { color: var(--rose); }
+
+.top-bar__nav { display: flex; gap: 36px; align-items: center; }
+.top-bar__nav a {
+  font-size: 11px; font-weight: 500; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--muted); transition: color 0.2s;
+}
+.top-bar__nav a:hover { color: var(--rose); }
+
+.top-bar__toggle {
+  display: none; flex-direction: column; gap: 5px;
+  background: none; border: none; cursor: pointer; padding: 4px;
+}
+.top-bar__toggle-bar { display: block; width: 22px; height: 1px; background-color: var(--ink); }
+
+.top-bar__dropdown {
+  display: flex; flex-direction: column;
+  border-top: 1px solid var(--border);
+  padding: 8px 28px 16px; background-color: var(--cream);
+}
+.top-bar__dropdown a {
+  font-size: 12px; font-weight: 500; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--ink);
+  padding: 12px 0; border-bottom: 1px solid var(--border); display: block;
+}
+
+/* hide hamburger by default (desktop) */
+.top-bar__toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* mobile behavior */
+@media (max-width: 768px) {
+  .top-bar__nav {
+    display: none;
+  }
+
+  .top-bar__toggle {
+    display: flex;
+  }
+}
+.top-bar__dropdown {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
+  padding: 8px 28px 16px;
+  background-color: var(--cream);
+}
+
+.top-bar__dropdown div {
+  border-bottom: 1px solid var(--border);
+}
+
+.top-bar__dropdown a {
+  display: block;
+  padding: 12px 0;
+}
